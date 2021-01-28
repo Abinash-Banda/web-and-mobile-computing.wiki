@@ -11,8 +11,7 @@ screenshot for Headings and Paragraphs
 screenshot for Image and Video Tags
 ![](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP2/Documentation/images%26video.png)
 screenshot for Ordered and Unordered Lists
-![](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP2/Documentation/lists.png)
-screenshot for 
+![](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP2/Documentation/lists.png) 
 # Cube Making
 ## Cube HTML code
 ![](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP2/Documentation/cube_html.png)
