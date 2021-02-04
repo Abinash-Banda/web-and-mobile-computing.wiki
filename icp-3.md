@@ -1,5 +1,6 @@
 # output 
 ## Task 1 html
+ I used javascript eventlisteners by targeting  all the wanted elements from the html And by using Math.random() generated a random value for computer, compared that with user choice and based on the output have updated then result which is also targeted from the html.
 
 ![task 1 html](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP3/Documentation/Images/task1html.png)
 
