@@ -50,11 +50,11 @@ it targets all the table elements to customize and additionally bootstrap was ad
 
 ![home](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/icp%205/Documentation/output%201.png)
 
-## changing events output 
+## adding  events output 
 
 ![events](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/icp%205/Documentation/output%202.png) 
 
-## todo list
+## todo task list
  
 ![list](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/icp%205/Documentation/output%203.png)
 
