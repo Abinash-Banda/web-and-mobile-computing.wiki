@@ -10,7 +10,11 @@ Here i was asked to create an angular application for recipe finder and location
 
 ![search1](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP6/Documentation/searchcode1.PNG)
 
+Below is the logic in typescript where we pulled recipe name, content in the recipe and link of recipe from EDAMAM API
+
 ![search2](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP6/Documentation/searchcode2.PNG)
+
+Below is the logic in typescript where we pulled restaurant name, content in the location, latitude and longitude and link of recipe from FOURSQUARE API
 
 ![search3](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP6/Documentation/searchcode3.PNG)
 
