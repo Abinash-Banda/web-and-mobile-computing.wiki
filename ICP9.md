@@ -30,34 +30,34 @@ f. When clicked on the 'ORDER' button, an option to send an email with the summa
 
 ## Main Activity
 
-![code 1](https://github.com/Abinash-Banda/web-and-mobile-computing/tree/master/ICP9/Documentation/Screenshot%20(18).png)
+![code 1](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP9/Documentation/Screenshot%20(18).png)
 
-![code 2](https://github.com/Abinash-Banda/web-and-mobile-computing/tree/master/ICP9/Documentation/Screenshot%20(19).png)
+![code 2](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP9/Documentation/Screenshot%20(19).png)
 
-![code 3](https://github.com/Abinash-Banda/web-and-mobile-computing/tree/master/ICP9/Documentation/Screenshot%20(20).png)
+![code 3](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP9/Documentation/Screenshot%20(20).png)
 
-![code 4](https://github.com/Abinash-Banda/web-and-mobile-computing/tree/master/ICP9/Documentation/Screenshot%20(21).png)
+![code 4](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP9/Documentation/Screenshot%20(21).png)
 
-![code 5](https://github.com/Abinash-Banda/web-and-mobile-computing/tree/master/ICP9/Documentation/Screenshot%20(22).png)
+![code 5](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP9/Documentation/Screenshot%20(22).png)
 
-![code 6](https://github.com/Abinash-Banda/web-and-mobile-computing/tree/master/ICP9/Documentation/Screenshot%20(23).png)
+![code 6](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP9/Documentation/Screenshot%20(23).png)
 
 ## Order Summary
 
-![code 7](https://github.com/Abinash-Banda/web-and-mobile-computing/tree/master/ICP9/Documentation/Screenshot%20(24).png)
+![code 7](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP9/Documentation/Screenshot%20(24).png)
 
 # OUTPUT
 
-![code 8](https://github.com/Abinash-Banda/web-and-mobile-computing/tree/master/ICP9/Documentation/Screenshot%20(25).png)
+![code 8](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP9/Documentation/Screenshot%20(25).png)
 
-![code 9](https://github.com/Abinash-Banda/web-and-mobile-computing/tree/master/ICP9/Documentation/Screenshot%20(26).png)
+![code 9](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP9/Documentation/Screenshot%20(26).png)
 
-![code 10](https://github.com/Abinash-Banda/web-and-mobile-computing/tree/master/ICP9/Documentation/Screenshot%20(27).png)
+![code 10](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP9/Documentation/Screenshot%20(27).png)
 
-![code 11](https://github.com/Abinash-Banda/web-and-mobile-computing/tree/master/ICP9/Documentation/Screenshot%20(28).png)
+![code 11](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP9/Documentation/Screenshot%20(28).png)
 
-![code12](https://github.com/Abinash-Banda/web-and-mobile-computing/tree/master/ICP9/Documentation/Screenshot%20(29).png)
+![code12](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP9/Documentation/Screenshot%20(29).png)
 
-![code 13](https://github.com/Abinash-Banda/web-and-mobile-computing/tree/master/ICP9/Documentation/Screenshot%20(30).png)
+![code 13](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP9/Documentation/Screenshot%20(30).png)
 
 
