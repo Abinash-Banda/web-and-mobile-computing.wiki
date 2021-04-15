@@ -27,4 +27,4 @@ Storage Code
    ![Output 4](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP11/Documentation/4.png)
 
 5. Location Screen
-   ![Output 5](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP11/Documentation/5.png)
+   ![Output 5](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP11/Documentation/5.PNG)
