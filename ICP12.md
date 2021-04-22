@@ -1,4 +1,4 @@
-# This is my Readme for ICP 12
+# This is my Wiki for ICP 12
 
 In this ICP we have focused on the Firebase and SQlite databases
 
