@@ -28,4 +28,4 @@ The application will work like below:
 
 ![1](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP13/Documentation/Output1.jpg)
 
-![2](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP13/Documentation/Output2png)
+![2](https://github.com/Abinash-Banda/web-and-mobile-computing/blob/master/ICP13/Documentation/Output2jpeg)
